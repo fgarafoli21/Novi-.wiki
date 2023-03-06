@@ -1,4 +1,4 @@
 |Rbr.|Nazvi poglavlja|Upute
 |----|---------------|-----
-|1.  |Uvod           | 
+|2.1  |Perspektiva proizvoda           | 
 |1.2.|opseg          |
