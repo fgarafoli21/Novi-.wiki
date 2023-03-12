@@ -53,4 +53,12 @@
 | Način provjere | Provjeriti postoji li opcija za prilagodbu modela praćenja ili dodavanje novih elemenata praćenja u postojećem softveru. Istražiti postoje li opcije za uređivanje i dodavanje novih bodovnih skala ili kriterija za ocjenjivanje. Provjeriti postoji li opcija za izmjenu izvještaja i prikaza podataka kako bi se odrazilo novo praćenje.
 | Prioritet [1-5] | 1 
 |Izvor/Porijeklo| Korisnički zahtjev
+
+| Identifikator  | 8 |
+| ------------- | ------------- |
+| Zahjtev  | generiranja automatiziranih izvještaja  |
+| Obrazloženje | Mogućnost generiranja automatiziranih izvještaja odnosi se na sposobnost softvera da automatski generira različite vrste izvještaja na temelju podataka koje se nalaze u sustavu praćenja učenika.
+| Način provjere | Provjerom funkcionalnosti softvera - provjerom da li se softver može konfigurirati i programirati za automatsko generiranje različitih vrsta izvještaja, Testiranjem funkcionalnosti, Pregledom dokumentacije i referenci 
+| Prioritet [1-5] | 3 
+|Izvor/Porijeklo| Korisnički zahtjev
                                                                  
