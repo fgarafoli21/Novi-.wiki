@@ -29,4 +29,12 @@
 | Način provjere | Unos bodova za pojedinog studenta - unutar sučelja softvera, korisnik (nastavnik) može odabrati određenog studenta za kojeg želi unijeti bodove za određeni element praćenja, skupni unos bodova za više studenata - alternativno, korisnik može odabrati više studenata za koje želi unijeti bodove za određeni element praćenja, i import bodova nekog vanjskog izvora
 | Prioritet [1-5] | 1 
 |Izvor/Porijeklo| Korisnički zahtjev
+
+| Identifikator  | 5 |
+| ------------- | ------------- |
+| Zahjtev  | Generiranje prijedloga ocijene na temelju ostvarenih bodova  |
+| Obrazloženje | Ova funkcionalnost omogućuje nastavnicima da generiraju prijedloge ocjena za studente na temelju ostvarenih bodova i definirane bodovne skale za svaki element praćenja. Bodovna skala definira koji broj bodova se dodjeljuje za određenu ocjenu (npr. 0-50 bodova za ocjenu 1, 51-60 bodova za ocjenu 2 i tako dalje). Kada su bodovi uneseni za sve elemente praćenja, softver će izračunati ukupan broj bodova za svakog studenta. Zatim, na temelju definirane bodovne skale, softver će predložiti ocjenu koju bi student trebao dobiti.
+| Način provjere |  Ovisi o specifičnostima softverskog rješenja koje se koristi. Obično, ova funkcionalnost provjerava se tako što se unesu bodovi koje je student ostvario za svaki element praćenja i odabere se bodovna skala koju koristi institucija
+| Prioritet [1-5] | 1 
+|Izvor/Porijeklo| Korisnički zahtjev
                                                                  
