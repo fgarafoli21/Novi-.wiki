@@ -1,4 +1,2 @@
-|Identifikator|1|
-|Zahjtev | asdasdasd | 
-
+| Content Cell  | Content Cell  |
                                                                  
