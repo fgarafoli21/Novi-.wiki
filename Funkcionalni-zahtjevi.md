@@ -37,4 +37,12 @@
 | Način provjere |  Ovisi o specifičnostima softverskog rješenja koje se koristi. Obično, ova funkcionalnost provjerava se tako što se unesu bodovi koje je student ostvario za svaki element praćenja i odabere se bodovna skala koju koristi institucija
 | Prioritet [1-5] | 1 
 |Izvor/Porijeklo| Korisnički zahtjev
+
+| Identifikator  | 6 |
+| ------------- | ------------- |
+| Zahjtev  | Ograničavanje pristupa evidenciji samo na nastavnike  |
+| Obrazloženje | Ograničavanje pristupa evidenciji samo na nastavnike je važna sigurnosna mjera koja štiti osjetljive podatke o studentima. To znači da samo ovlašteni nastavnici imaju pristup evidenciji i mogu pregledavati, mijenjati i unijeti podatke o studentima. Sustav bi trebao imati pouzdanu autentikaciju i autorizaciju koja bi omogućila samo nastavnicima pristup sustavu i određenim funkcionalnostima.
+| Način provjere | Način provjere mogućnosti ograničavanja pristupa evidenciji samo na nastavnike je korištenje autentikacije i autorizacije. To znači da bi se pristup softveru mogao ograničiti samo na nastavnike koji su prethodno registrirani i autentificirani pomoću korisničkog imena i lozinke.
+| Prioritet [1-5] | 1 
+|Izvor/Porijeklo| Korisnički zahtjev
                                                                  
