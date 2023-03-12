@@ -61,4 +61,12 @@
 | Način provjere | Provjerom funkcionalnosti softvera - provjerom da li se softver može konfigurirati i programirati za automatsko generiranje različitih vrsta izvještaja, Testiranjem funkcionalnosti, Pregledom dokumentacije i referenci 
 | Prioritet [1-5] | 3 
 |Izvor/Porijeklo| Korisnički zahtjev
+
+| Identifikator  | 9 |
+| ------------- | ------------- |
+| Zahjtev  | Generiranje popisa studenata koji nisu ostvarili uvjete za potpis  |
+| Obrazloženje | Mogućnost generiranja popisa studenata koji nisu ostvarili uvjete za potpis jedan je od funkcionalnih zahtjeva sustava za praćenje studenata. Ova funkcionalnost omogućuje nastavnicima da brzo i jednostavno dobiju pregled studenata koji nisu ostvarili dovoljno bodova za potpis na određenom elementu praćenja, kao što su ispiti, zadaće, seminari ili projektne aktivnosti.
+| Način provjere | Potrebno je provjeriti je li funkcionalnost opisana u specifikaciji softvera. Ako je funkcionalnost opisana, potrebno je provjeriti je li softver implementiran na način da omogućava generiranje popisa studenata koji nisu ostvarili uvjete za potpis.
+| Prioritet [1-5] |2
+|Izvor/Porijeklo| Korisnički zahtjev
                                                                  
