@@ -1,5 +1,5 @@
-|Rbr.|Nazvi poglavlja|Upute
+|Identifikator|1|
 |----|---------------|-----
-|2  | Općeniti opis | 
+|Zahjtev | asdasdasd | 
 
                                                                  
