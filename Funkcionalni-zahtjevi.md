@@ -21,4 +21,12 @@
 | Način provjere | Jedan on načina provjere  bio bi pregledom korisničkog sučelja ili uputstva za korištenje softvera. U korisničkom sučelju bi trebalo biti jasno označeno gdje se nalazi opcija za definiranje elemenata praćenja te bi korisnik trebao moći lako pronaći i koristiti tu opciju. 
 | Prioritet [1-5] | 1 
 |Izvor/Porijeklo| Korisnički zahtjev
+
+| Identifikator  | 4 |
+| ------------- | ------------- |
+| Zahjtev  | Unos boda studenata za svaki element praćenja  |
+| Obrazloženje | Mogućnost unosa bodova studenata za svaki element praćenja omogućuje nastavnicima da za svakog studenta evidentiraju bodove za svaki definirani element praćenja. Ova funkcionalnost omogućuje detaljno praćenje rada studenata i njihovog napretka tijekom semestra.
+| Način provjere | Unos bodova za pojedinog studenta - unutar sučelja softvera, korisnik (nastavnik) može odabrati određenog studenta za kojeg želi unijeti bodove za određeni element praćenja, skupni unos bodova za više studenata - alternativno, korisnik može odabrati više studenata za koje želi unijeti bodove za određeni element praćenja, i import bodova nekog vanjskog izvora
+| Prioritet [1-5] | 1 
+|Izvor/Porijeklo| Korisnički zahtjev
                                                                  
