@@ -48,9 +48,9 @@
 
 | Identifikator  | 7 |
 | ------------- | ------------- |
-| Zahjtev  | Evidencija studenata koji su upisani na kolegij  |
-| Obrazloženje | Ova mogućnost omogućava nastavnicima da imaju uvid u popis studenata koji su upisani na njihov kolegij te da mogu pratiti njihov napredak tijekom semestra. Također, ova mogućnost olakšava provjeru i potpisivanje potrebnih dokumenata za studente koji su uspješno završili kolegij, a potrebno im je dokazati svoj upis i završenost kolegija u svrhu ostvarivanja prava na rad ili daljnje školovanje.
-| Način provjere | Može se provjeriti kroz funkcionalnost softvera za upravljanje kolegijima. Prilikom početka akademske godine, nastavnik ili administrativno osoblje mogu uvesti listu studenata koji su upisani na kolegij u softver. Ova lista može biti u obliku Excel ili CSV datoteke
+| Zahjtev  | Prilagodba softvera u slučaju izmjena u modelu praćenja  |
+| Obrazloženje | Mogućnost prilagodbe softvera u slučaju izmjena u modelu praćenja odnosi se na fleksibilnost softvera da se prilagodi promjenama u sustavu praćenja bodovanja studenata koje može donijeti obrazovna institucija. Kada se sustav bodovanja studenta mijenja, kao što može biti promjena u broju i vrsti elemenata praćenja, bodovnoj skali, težinama ili pravilima za izračunavanje konačne ocjene, softver za upravljanje evidencijom trebao bi omogućiti nastavnicima da te promjene unesu u sustav.
+| Način provjere | Provjeriti postoji li opcija za prilagodbu modela praćenja ili dodavanje novih elemenata praćenja u postojećem softveru. Istražiti postoje li opcije za uređivanje i dodavanje novih bodovnih skala ili kriterija za ocjenjivanje. Provjeriti postoji li opcija za izmjenu izvještaja i prikaza podataka kako bi se odrazilo novo praćenje.
 | Prioritet [1-5] | 1 
 |Izvor/Porijeklo| Korisnički zahtjev
                                                                  
