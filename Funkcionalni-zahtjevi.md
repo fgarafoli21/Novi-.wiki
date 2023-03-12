@@ -69,4 +69,12 @@
 | Način provjere | Potrebno je provjeriti je li funkcionalnost opisana u specifikaciji softvera. Ako je funkcionalnost opisana, potrebno je provjeriti je li softver implementiran na način da omogućava generiranje popisa studenata koji nisu ostvarili uvjete za potpis.
 | Prioritet [1-5] |2
 |Izvor/Porijeklo| Korisnički zahtjev
+
+| Identifikator  | 10 |
+| ------------- | ------------- |
+| Zahjtev  | prikaz detaljnih rezultata kontinuiranog praćenja za sve studente koji su ostvarili pravo na potpis  |
+| Obrazloženje | Mogućnost prikaza detaljnih rezultata kontinuiranog praćenja za sve studente koji su ostvarili pravo na potpis u softveru za praćenje studenata omogućuje nastavnicima uvid u pojedinačne rezultate svakog studenta. Na taj način, nastavnik može pratiti napredak svakog studenta tijekom semestra, analizirati gdje su studenti jači ili slabiji, te na temelju toga prilagođavati nastavu i raditi na poboljšanju njihovih znanja i vještina.
+| Način provjere | Može se provjeriti kroz funkcionalnost softvera.
+| Prioritet [1-5] | 1 
+|Izvor/Porijeklo| Korisnički zahtjev
                                                                  
