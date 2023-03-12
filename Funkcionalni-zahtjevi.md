@@ -13,4 +13,12 @@
 | Način provjere |  Provjera korisničkog sučelja softvera za evidenciju studenata, gdje bi trebao postojati zaseban obrazac ili modul za unos podataka o studentima
 | Prioritet [1-5] | 1 
 |Izvor/Porijeklo| Korisnički zahtjev
+
+| Identifikator  | 3 |
+| ------------- | ------------- |
+| Zahjtev  | Definiranje elementa praćenja  |
+| Obrazloženje | Mogućnost definiranja elementa praćenja omogućuje nastavnicima da kreiraju nove kategorije ili kriterije za vrednovanje studenata na kolegiju, ako postojeći elementi nisu dovoljni ili ako se model praćenja promijeni.
+| Način provjere | Jedan on načina provjere  bio bi pregledom korisničkog sučelja ili uputstva za korištenje softvera. U korisničkom sučelju bi trebalo biti jasno označeno gdje se nalazi opcija za definiranje elemenata praćenja te bi korisnik trebao moći lako pronaći i koristiti tu opciju. 
+| Prioritet [1-5] | 1 
+|Izvor/Porijeklo| Korisnički zahtjev
                                                                  
